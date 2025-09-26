@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Kisah Sukses Bill Gates</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f0f3f7, #e6ebf1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .blog-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        article {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+
+        article:hover {
+            transform: translateY(-3px);
+        }
+
+        .article-title {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .article-meta {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .article-content h2 {
+            margin: 25px 0 15px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        .article-content p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        blockquote {
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin: 20px 0;
+            font-style: italic;
+            color: #555;
+            background: #f3f7fb;
+            border-radius: 5px;
+        }
+
+        .conclusion {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border-left: 4px solid #2ecc71;
+        }
+
+        .sidebar {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 20px;
+            height: fit-content;
+            transition: transform 0.3s ease;
+        }
+
+        .sidebar:hover {
+            transform: translateY(-3px);
+        }
+
+        .sidebar-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: #bdc3c7;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        footer p span {
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        @media (max-width: 992px) {
+            .blog-content {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="blog-content">
+            <article>
+                <h1 class="article-title">Bill Gates: Dari Garasi ke Microsoft</h1>
+                <div class="article-meta">Diposting pada 26 September 2025 • Oleh Alandrian Surya Tantra</div>
+
+                <img src="https://media.wired.com/photos/627c21284eacca8cb6d6f5f4/191:100/w_1280,c_limit/Bill-Gates-Business-2.jpg"
+                    alt="Bill Gates" class="featured-image">
+
+                <div class="article-content">
+                    <h2>Perjalanan Hidup</h2>
+                    <p>Bill Gates lahir di Seattle, Amerika Serikat, pada 28 Oktober 1955. Sejak kecil ia menunjukkan
+                        ketertarikan yang besar terhadap komputer. Saat remaja, ia sudah menulis program sederhana di
+                        komputer sekolahnya, sesuatu yang jarang dilakukan anak muda pada masa itu.</p>
+
+                    <p>Pada usia muda, Gates bersama sahabatnya Paul Allen mulai bermimpi membangun perusahaan perangkat
+                        lunak. Mereka percaya bahwa suatu hari komputer pribadi akan digunakan oleh jutaan orang di
+                        seluruh dunia, meskipun pada saat itu komputer masih sangat mahal dan jarang ditemui.</p>
+
+                    <p>Keputusan besar diambil ketika Gates memilih keluar dari Harvard University demi mengejar
+                        impiannya. Bersama Allen, ia mendirikan Microsoft pada tahun 1975 di sebuah garasi kecil. Visi
+                        mereka adalah menghadirkan komputer di setiap meja dan rumah, dengan sistem operasi yang mudah
+                        digunakan.</p>
+
+                    <p>Microsoft kemudian berkembang pesat. Produk andalannya, Windows, menjadi sistem operasi paling
+                        populer di dunia. Dari seorang mahasiswa dropout, Gates berhasil membangun kerajaan teknologi
+                        yang mengubah cara manusia bekerja, belajar, dan berkomunikasi.</p>
+
+                    <img src="https://media.istockphoto.com/id/1346944355/id/foto/kantor-pusat-microsoft-dan-kantor-di-city-gate-towers-di-bagian-utara-kota.jpg?s=170667a&w=0&k=20&c=mQLPPyFrr3IOvSpKOLMa9VUOACG949tU-pM7Dqjz0a8="
+                        alt="Microsoft" class="featured-image">
+
+                    <h2>Pelajaran yang Dapat Dipetik</h2>
+                    <p>Kisah Bill Gates mengajarkan bahwa keberanian mengambil keputusan besar adalah salah satu kunci
+                        kesuksesan. Ia berani meninggalkan zona nyaman demi mengejar mimpinya. Tidak semua orang berani
+                        keluar dari universitas bergengsi, tetapi Gates membuktikan bahwa keputusan berisiko bisa
+                        membawa hasil besar bila disertai visi dan kerja keras.</p>
+
+                    <p>Selain itu, Gates juga menunjukkan pentingnya memiliki visi jangka panjang. Ia tidak hanya
+                        memikirkan keuntungan bisnis, melainkan bagaimana teknologinya bisa diakses oleh semua orang.
+                        Filosofi ini menjadikan Microsoft perusahaan yang relevan hingga puluhan tahun.</p>
+
+                    <h2>Kesimpulan</h2>
+                    <div class="conclusion">
+                        <p>Kisah Bill Gates adalah inspirasi bagi generasi muda untuk berani bermimpi besar, bekerja
+                            keras, dan tidak takut mengambil risiko. Dari garasi kecil hingga menjadi salah satu orang
+                            terkaya di dunia, Gates membuktikan bahwa ketekunan, visi, dan keberanian dapat mengubah
+                            dunia.</p>
+                    </div>
+                </div>
+            </article>
+
+            <aside class="sidebar">
+                <h3 class="sidebar-title">Tentang Penulis</h3>
+                <div class="author-info">
+                    <img src="1.jpeg" alt="Penulis" class="author-avatar">
+                    <div>
+                        <h4>Alandrian Surya Tantra</h4>
+                        <p>Mahasiswa & Programmer</p>
+                        <p><strong>NIM:</strong> 20240801141</p>
+                    </div>
+                </div>
+                <p>Menulis tentang kisah inspiratif tokoh dunia dan perjalanan sukses mereka.</p>
+            </aside>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy;2025. Dibuat oleh Alandrian Surya Tantra.</p>
+    </footer>
+</body>
+
+</html>
